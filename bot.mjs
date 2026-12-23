@@ -1,3 +1,4 @@
+// race2 rebuild 2026-12-23
 // Live paper-trading bot for make.fun predicted-crypto-race-02 on predicted.gg.
 //
 // Scoring is MPPM(gamma=10) over two UTC day splits: variance and drawdown are
