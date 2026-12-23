@@ -1,8 +1,8 @@
 # makefun-predicted-crypto-race
 
-[![make.fun · predicted-crypto-race-02](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
-[![rank](https://make.fun/badge/predicted-crypto-race-02/kebon0798/makefun-predicted-crypto-race/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
-[![reward](https://make.fun/badge/predicted-crypto-race-02/kebon0798/makefun-predicted-crypto-race/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![make.fun · predicted-crypto-race-01](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![rank](https://make.fun/badge/predicted-crypto-race-01/kebon0798/makefun-predicted-crypto-race2/rank.svg)](https://make.fun/bounty/predicted-crypto-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/kebon0798/makefun-predicted-crypto-race2/reward.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
 
 Steady-momentum paper-trading bot for the predicted.gg crypto race: tiny
 long-only entries on the strongest BTC/ETH/SOL 24h momentum, hard take-profit /
